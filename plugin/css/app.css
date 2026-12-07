@@ -415,3 +415,19 @@
     animation: none;
   }
 }
+
+/* ── קישור עם כמה ערכים (כלל א׳: כולם נפתחים) ───────────────────────── */
+
+.mlink.multi {
+  text-decoration-style: double;
+}
+
+.multi-note {
+  margin-bottom: 0.75em;
+}
+
+.article-sep {
+  border: none;
+  border-top: 2px solid var(--color-outline-variant, #ccc);
+  margin: 1.5em 0;
+}

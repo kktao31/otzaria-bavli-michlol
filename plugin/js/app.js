@@ -128,6 +128,7 @@
       const index = await window.MichlolData.loadIndex();
       state.index = index;
       state.matcher = new MM.Matcher(index);
+      state.curated = await window.MichlolData.loadCurated();
       el.dataInfo.textContent =
         `${index.articles.length.toLocaleString('he')} ערכים, ${index.terms.length.toLocaleString('he')} מונחים · ` +
         `${index.source || 'המכלול'} · נבנה ${index.built || ''}`;
@@ -215,6 +216,7 @@
       matches: [],
       annotated: [],
       seen: new Set(),
+      cocc: new Map(), // ספירת הופעות של ביטויים מאושרים בכל דף
       curSection: '',
       tail: '',
       done: false,
@@ -294,14 +296,61 @@
     }
   }
 
+  /** "דף ב." / "דף ב:" → "ב" — מפתח הדף (שני העמודים יחד). */
+  function dafKey(section) {
+    return String(section || '').replace(/^דף\s*/, '').replace(/[.:]\s*$/, '').trim();
+  }
+
+  /** הקישורים המאושרים (ai-links) לדף הזה, אם נבדק. */
+  function curatedFor(book, i) {
+    const m = state.curated && state.curated.m && state.curated.m[book.title];
+    return m ? m[dafKey(book.section[i])] || null : null;
+  }
+
+  /**
+   * קישורים מאושרים: כל רשומה היא [טקסט בלי ניקוד, מספר ההופעה שלו בדף, [מזהי ערכים]].
+   * סופרים את ההופעות לפי סדר השורות בדף, ומקשרים רק את ההופעה שנבחרה.
+   */
+  function curatedMatches(book, i, list, text) {
+    const map = [];
+    let norm = '';
+    for (let k = 0; k < text.length; k++) {
+      const c = text.charCodeAt(k);
+      if (c >= 0x0591 && c <= 0x05c7) continue; // ניקוד וטעמים — כמו בבנייה
+      map.push(k);
+      norm += text[k];
+    }
+    const daf = dafKey(book.section[i]);
+    const out = [];
+    for (const [t, occ, ids] of list) {
+      const key = daf + '\u0001' + t;
+      let n = book.cocc.get(key) || 0;
+      let p = -1;
+      while ((p = norm.indexOf(t, p + 1)) !== -1) {
+        n++;
+        if (n === occ) {
+          const valid = ids.filter((x) => typeof x === 'number');
+          if (valid.length) out.push({ start: map[p], end: map[p + t.length - 1] + 1, id: valid[0], ids: valid });
+        }
+      }
+      book.cocc.set(key, n);
+    }
+    out.sort((a, b) => a.start - b.start);
+    const clean = [];
+    for (const m of out) if (!clean.length || m.start >= clean[clean.length - 1].end) clean.push(m);
+    return clean.length ? clean : null;
+  }
+
   function computeMatches(book, i, div, heading) {
     if (!book.linked || !state.matcher || heading) return null;
     const text = div.textContent;
+    const cur = curatedFor(book, i);
+    if (cur) return curatedMatches(book, i, cur, text);
     const found = state.matcher.findInText(text);
     if (!found.length) return null;
     const out = [];
     for (const m of found) {
-      const key = book.section[i] + '\u0001' + m.id;
+      const key = dafKey(book.section[i]) + '\u0001' + m.id; // כלל: ערך פעם אחת בכל דף
       if (state.settings.firstOnly && book.seen.has(key)) continue;
       book.seen.add(key);
       out.push(m);
@@ -314,6 +363,7 @@
     const book = state.book;
     if (!book) return;
     book.seen = new Set();
+    book.cocc = new Map();
     for (let i = 0; i < book.source.length; i++) {
       const div = book.els[i];
       if (book.annotated[i]) sanitizeInto(div, book.source[i]);
@@ -332,10 +382,10 @@
     const ms = book.matches[i];
     if (!ms) return;
     const div = book.els[i];
-    for (let k = ms.length - 1; k >= 0; k--) wrapRange(div, ms[k].start, ms[k].end, ms[k].id);
+    for (let k = ms.length - 1; k >= 0; k--) wrapRange(div, ms[k].start, ms[k].end, ms[k].id, ms[k].ids);
   }
 
-  function wrapRange(root, start, end, id) {
+  function wrapRange(root, start, end, id, ids) {
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
     const nodes = [];
     let pos = 0;
@@ -345,7 +395,8 @@
       pos += len;
       if (pos >= end) break;
     }
-    const title = state.index ? state.index.articles[id][0] : '';
+    const all = ids && ids.length > 1 ? ids : [id];
+    const title = state.index ? all.map((x) => state.index.articles[x][0]).join(' · ') : '';
     for (const { n, from, to } of nodes) {
       let node = n;
       if (from > 0) node = node.splitText(from);
@@ -353,6 +404,7 @@
       const a = document.createElement('span');
       a.className = 'mlink';
       a.dataset.id = id;
+      if (all.length > 1) { a.dataset.ids = all.join(','); a.classList.add('multi'); }
       a.setAttribute('role', 'link');
       a.tabIndex = 0;
       a.title = 'המכלול: ' + title;
@@ -500,7 +552,8 @@
     el.paneBack.disabled = state.hIndex <= 0;
     el.paneForward.disabled = state.hIndex >= state.history.length - 1;
     openPane(false);
-    if (entry.kind === 'article') renderArticle(entry.id);
+    if (entry.kind === 'article') renderArticles([entry.id], state.history[state.hIndex]);
+    else if (entry.kind === 'multi') renderArticles(entry.ids, state.history[state.hIndex]);
     else if (entry.kind === 'search') renderSearch(entry.q);
     else if (entry.kind === 'page') renderPageList(true);
   }
@@ -532,22 +585,38 @@
     body.appendChild(p);
   }
 
-  async function renderArticle(id) {
+  /** כמה ערכים מתאימים לאותה מילה — כולם נפתחים, זה מתחת לזה (כלל א׳). */
+  async function renderArticles(ids, entry) {
     const body = el.paneBody;
     body.replaceChildren();
     if (!state.index) { body.appendChild(dataProblemNote()); return; }
     const loading = document.createElement('div');
     loading.className = 'spinner';
     body.appendChild(loading);
-    let art;
+    let arts;
     try {
-      art = await window.MichlolData.loadArticle(state.index, id);
+      arts = await Promise.all(ids.map((id) => window.MichlolData.loadArticle(state.index, id)));
     } catch (e) {
       body.replaceChildren(dataProblemNote());
       return;
     }
-    const cur = state.history[state.hIndex];
-    if (!cur || cur.kind !== 'article' || cur.id !== id) return;
+    if (state.history[state.hIndex] !== entry) return;
+    const parts = [];
+    if (arts.length > 1) {
+      const note = document.createElement('p');
+      note.className = 'article-meta multi-note';
+      note.textContent = 'למילה הזו מתאימים ' + arts.length + ' ערכים: ' + arts.map((a) => a.title).join(' · ');
+      parts.push(note);
+    }
+    arts.forEach((art, k) => {
+      if (k > 0) { const hr = document.createElement('hr'); hr.className = 'article-sep'; parts.push(hr); }
+      parts.push(...articleNodes(art));
+    });
+    body.replaceChildren(...parts);
+    body.scrollTop = 0;
+  }
+
+  function articleNodes(art) {
     const h = document.createElement('h2');
     h.className = 'article-title';
     h.textContent = art.title;
@@ -571,8 +640,7 @@
       `התוכן מופץ ברישיון ${state.index.license || 'CC BY-SA'}; ייתכנו שינויים מהגרסה המקורית (ניקוי עיצוב וקיצור). ` +
       `נשמר בחבילה: ${state.index.built || ''}.`;
     parts.push(attr);
-    body.replaceChildren(...parts);
-    body.scrollTop = 0;
+    return parts;
   }
 
   function listRow(label, meta, onClick) {
@@ -910,7 +978,8 @@
       if (!a || !state.settings.links) return;
       if (window.getSelection && String(window.getSelection()).length > 0) return; // גרירה לבחירת טקסט
       setActiveLink(a);
-      navigatePane({ kind: 'article', id: Number(a.dataset.id) });
+      if (a.dataset.ids) navigatePane({ kind: 'multi', ids: a.dataset.ids.split(',').map(Number) });
+      else navigatePane({ kind: 'article', id: Number(a.dataset.id) });
     });
     el.book.addEventListener('keydown', (e) => {
       if (e.key !== 'Enter' && e.key !== ' ') return;

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.tkjhtbh.bavli-michlol",
   "name": "בבלי-מכלול",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "התלמוד הבבלי שבאוצריא עם קישורים לערכי המכלול: לחיצה על מושג, אישיות או מקום פותחת את הערך בחלונית צד. הכל אופליין.",
   "author": "tkjhtbh",
   "homepage": "https://github.com/tkjhtbh/otzaria-bavli-michlol",

@@ -61,6 +61,13 @@
     index(b64) { settle('index', b64); },
     /** נקרא מתוך data/a/<n>.js */
     shard(n, b64) { settle('shard:' + n, b64); },
+    /** נקרא מתוך data/curated.js — הקישורים שנבדקו בבינה מלאכותית (ai-links/) */
+    curated(b64) { settle('curated', b64); },
+
+    /** הקישורים המאושרים: { schema, m: { מסכת: { דף: [[טקסט, הופעה, [מזהים]], ...] } } }, או null כשאין. */
+    loadCurated() {
+      return loadScript('data/curated.js', 'curated').catch(() => null);
+    },
 
     /** טעינת המילון. נכשל ב-Error('missing:...') כשאין חבילת נתונים. */
     loadIndex() {

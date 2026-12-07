@@ -58,3 +58,7 @@ node build/pack.js --select "$WORK/selected.json" --articles "$WORK/articles.jso
   --titles "$WORK/titles.json" --out plugin/data
 cat plugin/data/build-info.json
 echo "::endgroup::"
+
+echo "::group::קישורים מאושרים (ai-links)"
+node build/curated_links.js --data plugin/data --links ai-links
+echo "::endgroup::"
