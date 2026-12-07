@@ -116,6 +116,10 @@ function main() {
   for (const t of top) console.log(`  ${t.hits}\t${t.phrase}\t→ ${t.title}`);
 
   fs.mkdirSync(path.dirname(a.out), { recursive: true });
+  // דו"ח לסקירה ידנית: כל המונחים לפי שכיחות (כדי לכוונן את stoplist/curated).
+  const report = [...terms].sort((x, y) => y.hits - x.hits)
+    .map((t) => [t.hits, t.phrase, t.title, t.source, t.flags].join('\t'));
+  fs.writeFileSync(path.join(path.dirname(a.out), 'terms-report.tsv'), 'hits\tphrase\ttitle\tsource\tflags\n' + report.join('\n') + '\n');
   fs.writeFileSync(
     a.out,
     JSON.stringify({
