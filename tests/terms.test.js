@@ -83,3 +83,16 @@ test('ערך לא רלוונטי (בלי מילות מפתח תורניות) א�
   assert.strictEqual(m['תרומה'], 'תרומה');
   assert.strictEqual(m['עמוד השחר'], 'עמוד השחר'); // צירוף: סף נמוך יותר
 });
+
+test('הפניה ממילה בודדת רק כשהיא צורה של שם הערך', () => {
+  const ok = [['כוהנ', 'כהן'], ['כהנימ', 'כהן'], ['טומאה', 'טומאה וטהרה'], ['עזרה', 'העזרה'], ['נדה', 'נידה']];
+  const bad = [['ימה', 'אגם'], ['גברא', 'שיטת בריסק'], ['מסי', 'ליונל מסי'], ['למד', 'ל']];
+  for (const [f, t] of ok) assert.ok(T.closeRedirect(f, t), `${f}→${t}`);
+  for (const [f, t] of bad) assert.ok(!T.closeRedirect(f, t), `${f}→${t}`);
+  const r = T.buildTerms({
+    articles: [art('חול', 500, true), art('חול (אישיות מהתנ"ך)'), art('באת\''), art('תקנת 1804')],
+    redirects: {},
+  });
+  const m = termMap(r);
+  assert.ok(!('חול' in m) && !('באת' in m) && !('תקנת' in m));
+});

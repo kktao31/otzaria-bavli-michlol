@@ -12,8 +12,7 @@ const M = require('../../plugin/js/matcher.js');
 
 /** תיאורים בסוגריים שמעידים שהערך שייך לעולם הגמרא — מועדפים בהכרעה. */
 const PREFERRED_QUALIFIERS = [
-  'אמורא', 'תנא', 'תלמוד', 'הלכה', 'יהדות', 'מסכת', 'מקרא', 'תנ"ך', 'תנ״ך',
-  'דמות מקראית', 'קרבן', 'קורבן', 'מצווה', 'מצוה', 'משנה', 'גמרא', 'חז"ל', 'חז״ל',
+  'אמורא', 'תנא', 'תלמוד', 'הלכה', 'יהדות', 'מסכת', 'קרבן', 'קורבן', 'מצווה', 'מצוה', 'משנה', 'גמרא', 'חז"ל', 'חז״ל',
   'מושג', 'מושג הלכתי', 'מונח', 'דין', 'עבודת המקדש', 'בית המקדש', 'מועד', 'חג',
 ];
 
@@ -33,6 +32,8 @@ function isContentTitle(title) {
   if (/^\d/.test(title)) return false; // שנים ותאריכים
   if (/[a-zA-Z]/.test(title)) return false;
   if (!/[א-ת]/.test(title)) return false;
+  if (/[0-9!]/.test(title)) return false; // "תקנת 1804", "חזק!"
+  if (!/\s/.test(title.replace(/\s*\(.*$/, '')) && /['׳]/.test(title)) return false; // "באת'", "ה'ן'"
   return true;
 }
 
@@ -47,8 +48,26 @@ function splitTitle(title) {
 function qualifierRank(q) {
   if (!q) return 0;
   if (BLOCKED_QUALIFIERS.some((b) => q === b || q.startsWith(b + ' ') || q.endsWith(' ' + b))) return -1;
+  // דמויות מקראיות ("חול (אישיות מהתנ"ך)", "בכל (בת אברהם)"): בגמרא המילה כמעט תמיד מילה רגילה.
+  if (/אישיות|דמות|מקרא|תנ["״]ך|^(בן|בת) /.test(q)) return 1;
   if (PREFERRED_QUALIFIERS.some((p) => q === p || q.includes(p))) return 2;
   return 1;
+}
+
+/**
+ * הפניה ממילה בודדת מתקבלת רק כשהיא צורה של שם הערך עצמו ("כוהן"→"כהן", "כהנים"→"כהן",
+ * "טומאה"→"טומאה וטהרה"), ולא הפניה רעיונית ("ימה"→"אגם", "גברא"→"שיטת בריסק").
+ */
+function closeRedirect(phrase, target) {
+  const words = M.normalizePhrase(splitTitle(target).base).split(' ');
+  if (words.length > 2) return false;
+  const head = words[0];
+  const heads = new Set([head, M.skeleton(head)]);
+  if (head.startsWith('ה') && head.length > 3) {
+    heads.add(head.slice(1));
+    heads.add(M.skeleton(head.slice(1)));
+  }
+  return M.candidateForms(phrase).some((f) => heads.has(f.key) || heads.has(M.skeleton(f.key)));
 }
 
 /** מילה עם גרשיים באמצע = ראשי תיבות. */
@@ -124,6 +143,8 @@ function buildTerms(titles, opts) {
     if (!isContentTitle(splitTitle(from).base)) continue;
     const target = resolve(from);
     if (!target || !usable(target)) continue;
+    const fromPhrase = M.normalizePhrase(splitTitle(from).base);
+    if (fromPhrase && !fromPhrase.includes(' ') && !isAbbreviation(from) && !closeRedirect(fromPhrase, target)) continue;
     add(from, target, 'redirect', 0);
   }
 
@@ -213,6 +234,7 @@ function parseStoplist(text) {
 }
 
 module.exports = {
+  closeRedirect,
   buildTerms,
   parseCurated,
   parseStoplist,
