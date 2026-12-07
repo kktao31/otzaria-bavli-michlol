@@ -1,0 +1,9 @@
+# קבצי ביניים של בניית הנתונים
+work/
+dist/
+# חבילת הנתונים נבנית ב-CI ומצורפת ל-Release (לא נשמרת ב-git)
+plugin/data/*
+!plugin/data/README.md
+node_modules/
+__pycache__/
+*.pyc

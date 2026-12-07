@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.tkjhtbh.bavli-michlol",
+  "name": "בבלי-מכלול",
+  "version": "1.0.0",
+  "description": "התלמוד הבבלי שבאוצריא עם קישורים לערכי המכלול: לחיצה על מושג, אישיות או מקום פותחת את הערך בחלונית צד. הכל אופליין.",
+  "author": "tkjhtbh",
+  "homepage": "https://github.com/tkjhtbh/otzaria-bavli-michlol",
+  "stability": "beta",
+  "entrypoint": "index.html",
+  "icon": "icon/icon.png",
+  "minAppVersion": "0.9.98.1",
+  "sdkVersion": "1.x",
+  "permissions": [
+    "reader.open",
+    "library.books.read",
+    "library.content.read"
+  ],
+  "network": {
+    "enabled": false,
+    "allowlist": []
+  },
+  "contributes": {
+    "toolTab": {
+      "title": "בבלי-מכלול",
+      "order": 300,
+      "defaultPinned": true,
+      "iconName": "book_information_24_regular"
+    }
+  }
+}
