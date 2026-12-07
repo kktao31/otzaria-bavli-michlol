@@ -64,10 +64,18 @@ function isAbbreviation(text) {
 function buildTerms(titles, opts) {
   opts = opts || {};
   const minArticleBytes = opts.minArticleBytes ?? 400;
-  const articles = new Map(); // title → {len, dis}
+  const minRelSingle = opts.minRelSingle ?? 2;
+  const minRelPhrase = opts.minRelPhrase ?? 1;
+  const articles = new Map(); // title → {len, dis, rel}
   for (const a of titles.articles || []) {
-    articles.set(a.t, { len: a.len || 0, dis: !!a.dis });
+    articles.set(a.t, { len: a.len || 0, dis: !!a.dis, rel: a.rel });
   }
+  /** האם הערך עוסק בעולם התורה מספיק כדי לקשר אליו (כשהמידע קיים — מקור ZIM). */
+  const relevantFor = (title, phrase) => {
+    const a = articles.get(title);
+    if (!a || a.rel === undefined || a.rel === null) return true;
+    return a.rel >= (phrase.includes(' ') ? minRelPhrase : minRelSingle);
+  };
   const redirects = titles.redirects || {};
   const resolve = (title) => {
     let t = String(title).split('#')[0].replace(/_/g, ' ').trim();
@@ -120,7 +128,7 @@ function buildTerms(titles, opts) {
   }
 
   const terms = [];
-  const skipped = { ambiguous: 0, disambig: 0 };
+  const skipped = { ambiguous: 0, disambig: 0, irrelevant: 0 };
   for (const [phrase, list] of cands) {
     const titlesSet = new Set(list.filter((c) => c.title).map((c) => c.title));
     if (!titlesSet.size) continue;
@@ -129,8 +137,9 @@ function buildTerms(titles, opts) {
     // 1) כותרת בלי סוגריים (או הפניה בלי סוגריים) — אם יש יעד יחיד כזה.
     const plain = new Set(list.filter((c) => c.title && !c.qualified).map((c) => c.title));
     if (!hasDisambig && plain.size === 1) chosen = [...plain][0];
-    // 2) אחרת: יעד יחיד עם תיאור מועדף (אמורא, הלכה...).
-    if (!chosen) {
+    // 2) אחרת: יעד יחיד עם תיאור מועדף (אמורא, הלכה...) — רק כשהמילה עצמה ידועה כדו-משמעית
+    //    (יש לה דף פירושונים או כמה ערכים), אחרת "כדי (אמורא)" היה מקושר לכל "כדי".
+    if (!chosen && (hasDisambig || plain.size > 1)) {
       const pref = new Set(list.filter((c) => c.title && c.rank >= 2).map((c) => c.title));
       if (pref.size === 1) chosen = [...pref][0];
     }
@@ -141,6 +150,7 @@ function buildTerms(titles, opts) {
       else skipped.ambiguous++;
       continue;
     }
+    if (!relevantFor(chosen, phrase)) { skipped.irrelevant++; continue; }
     const c = list.find((x) => x.title === chosen);
     terms.push({
       phrase,

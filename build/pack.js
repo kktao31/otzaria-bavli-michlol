@@ -98,11 +98,18 @@ function pack(opts) {
   });
   flush();
 
+  // סינון רלוונטיות גם כאן (מקור API: בשלב הכותרות עוד לא היה טקסט הערכים).
+  const minRelSingle = opts.minRelSingle ?? 2;
   const terms = [];
-  for (const [phrase, title, flags] of selected.terms) {
+  let irrelevant = 0;
+  for (const [phrase, title, flags, , source] of selected.terms) {
     const id = ids.get(title);
-    if (id !== undefined) terms.push([phrase, id, flags | 0]);
+    if (id === undefined) continue;
+    const rel = bodies.get(title).rel;
+    if (source !== 'curated' && !phrase.includes(' ') && typeof rel === 'number' && rel < minRelSingle) { irrelevant++; continue; }
+    terms.push([phrase, id, flags | 0]);
   }
+  if (irrelevant) console.log(`מונחים שהוסרו כלא רלוונטיים: ${irrelevant}`);
 
   const index = {
     v: 1,

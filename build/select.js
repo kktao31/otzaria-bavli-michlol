@@ -69,7 +69,7 @@ function main() {
 
   console.log(`ערכים: ${titles.articles.length}, הפניות: ${Object.keys(titles.redirects || {}).length}`);
   const built = buildTerms(titles, { curated, minArticleBytes: a.minArticleBytes });
-  console.log(`מונחים מועמדים: ${built.terms.length} (דו-משמעיים: ${built.skipped.ambiguous}, פירושונים: ${built.skipped.disambig})`);
+  console.log(`מונחים מועמדים: ${built.terms.length} (דו-משמעיים: ${built.skipped.ambiguous}, פירושונים: ${built.skipped.disambig}, לא רלוונטיים: ${built.skipped.irrelevant})`);
   if (built.curatedMisses.length) {
     console.log(`מונחים ידניים בלי ערך מתאים (${built.curatedMisses.length}): ${built.curatedMisses.join(', ')}`);
   }
@@ -111,9 +111,17 @@ function main() {
   const selectedTitles = Object.keys(articleHits).sort((x, y) => articleHits[y] - articleHits[x]);
   console.log(`ערכים שנבחרו: ${selectedTitles.length}`);
 
-  const top = [...terms].sort((x, y) => y.hits - x.hits).slice(0, 40);
+  const sorted = [...terms].sort((x, y) => y.hits - x.hits);
   console.log('המונחים השכיחים ביותר:');
-  for (const t of top) console.log(`  ${t.hits}\t${t.phrase}\t→ ${t.title}`);
+  for (const t of sorted.slice(0, 40)) console.log(`  ${t.hits}\t${t.phrase}\t→ ${t.title}`);
+  if (a.report) {
+    // לסקירה ביומן ה-CI: מילים בודדות שכיחות (שם נמצאות רוב הטעויות).
+    console.log('--- מילים בודדות שכיחות (לסקירה) ---');
+    for (const t of sorted.filter((x) => !x.phrase.includes(' ')).slice(0, Number(a.report))) {
+      console.log(`  ${t.hits}\t${t.phrase}\t→ ${t.title}\t[${t.source}]`);
+    }
+    console.log('--- סוף הרשימה ---');
+  }
 
   fs.mkdirSync(path.dirname(a.out), { recursive: true });
   // דו"ח לסקירה ידנית: כל המונחים לפי שכיחות (כדי לכוונן את stoplist/curated).

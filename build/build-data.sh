@@ -45,7 +45,7 @@ echo "::endgroup::"
 echo "::group::בחירת מונחים מול הש\"ס"
 node build/select.js --titles "$WORK/titles.json" --bavli "$BAVLI" \
   --curated build/curated.tsv --stoplist build/stoplist.txt \
-  --max-single-hits "$MAX_SINGLE_HITS" --out "$WORK/selected.json"
+  --max-single-hits "$MAX_SINGLE_HITS" --report 700 --out "$WORK/selected.json"
 echo "::endgroup::"
 
 echo "::group::שליפת הערכים וניקוי"

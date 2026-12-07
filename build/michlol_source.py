@@ -30,6 +30,22 @@ from bs4 import BeautifulSoup, Comment, NavigableString, Tag
 
 USER_AGENT = "OtzariaBavliMichlolBuilder/1.0 (offline plugin data build)"
 
+# מילות מפתח שמעידות שערך עוסק בעולם התורה/הגמרא (לסינון מונחים מקריים כמו "והא", "שאה").
+RELEVANCE_WORDS = [
+    "תלמוד", "משנה", "גמרא", "הלכה", "חז\"ל", "חז״ל", "תנא", "תנאים", "אמורא", "אמוראים",
+    "ש\"ס", "ש״ס", "מסכת", "ברייתא", "פסוק", "תנ\"ך", "תנ״ך", "מקרא", "מדרש", "רש\"י", "רש״י",
+    "רמב\"ם", "רמב״ם", "שולחן ערוך", "פוסקים", "ראשונים", "אחרונים", "בית המקדש", "קרבן", "קורבן",
+    "מצווה", "מצוות", "איסור", "טומאה", "סנהדרין", "תוספות", "תורה", "הקב\"ה", "הקב״ה", "חכמים",
+    "דאורייתא", "דרבנן", "בבלי", "ירושלמי", "תפילה", "ברכה", "שבת", "כהן", "כהנים", "נביא",
+]
+
+
+def relevance(html):
+    """מספר מילות המפתח השונות שמופיעות בטקסט הערך."""
+    text = re.sub(r"<[^>]+>", " ", html)
+    return sum(1 for w in RELEVANCE_WORDS if w in text)
+
+
 DISAMBIG_RE = re.compile(r"(דף פירושונים|דפי פירושונים|class=\"[^\"]*disambig|id=\"disambig)")
 
 # ------------------------------------------------------------------ ניקוי HTML
@@ -235,7 +251,7 @@ def zim_titles(path):
         content = bytes(item.content)
         text = content.decode("utf-8", "replace")
         dis = bool(DISAMBIG_RE.search(text))
-        articles.append({"t": title, "len": len(content), "dis": dis, "p": e.path})
+        articles.append({"t": title, "len": len(content), "dis": dis, "rel": relevance(text)})
         n += 1
         if n % 20000 == 0:
             print(f"  … {n} ערכים", file=sys.stderr)
@@ -260,7 +276,7 @@ def zim_articles(path, wanted, max_chars):
         if DISAMBIG_RE.search(html):
             continue
         clean, truncated = clean_html(html, max_chars)
-        yield {"t": t, "h": clean, "cut": truncated}
+        yield {"t": t, "h": clean, "cut": truncated, "rel": relevance(clean)}
 
 
 # ------------------------------------------------------------------ MediaWiki API
@@ -352,7 +368,7 @@ def api_articles(url, wanted, max_chars, workers=4):
         if any("פירושונים" in c for c in cats) or DISAMBIG_RE.search(html):
             return None
         clean, truncated = clean_html(html, max_chars)
-        return {"t": title, "h": clean, "cut": truncated}
+        return {"t": title, "h": clean, "cut": truncated, "rel": relevance(clean)}
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
         for i, r in enumerate(ex.map(one, wanted)):
