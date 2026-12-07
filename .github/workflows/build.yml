@@ -84,6 +84,8 @@ jobs:
           SOURCE: ${{ github.event.inputs.source || 'zim' }}
           MAX_CHARS: ${{ github.event.inputs.max_chars || '20000' }}
         run: bash build/build-data.sh 2>&1 | tee work-build.log
+      - name: בדיקת החבילה (דוגמאות ברכות ב., ניקיון הערכים)
+        run: node tests/check_pack.js plugin/data --strict
       - name: אריזה
         id: pack
         run: |

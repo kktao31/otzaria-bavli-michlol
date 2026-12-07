@@ -58,7 +58,7 @@ DROP_SELECTORS = [
     ".noprint", ".metadata", ".ambox", ".mbox", ".mw-empty-elt", ".catlinks", "#catlinks",
     ".printfooter", ".mw-cite-backlink", ".sister-project", ".navigation-not-searchable",
     ".hatnote", ".dablink", ".rellink", ".mw-jump-link", "#siteSub", "#contentSub",
-    ".mw-indicators", ".stub", ".shortdescription", ".sistersitebox", ".portal",
+    ".mw-indicators", ".error", ".scribunto-error", ".stub", ".shortdescription", ".sistersitebox", ".portal",
     ".mw-kartographer-maplink", ".geo", ".coordinates", "#coordinates", ".mw-headline-anchor",
     "[style*='display:none']", "[style*='display: none']", ".kiwix", "#mw-content-subtitle",
 ]

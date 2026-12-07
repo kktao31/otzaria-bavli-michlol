@@ -57,7 +57,7 @@ for (const f of shards) {
   for (const [id, rec] of Object.entries(data)) {
     n++;
     assert.strictEqual(index.articles[id][0], rec[0], 'כותרת לא תואמת');
-    assert.ok(!/<table|class=|<script|<img|<style/i.test(rec[1]), 'HTML לא נקי: ' + rec[0]);
+    assert.ok(!/<table|<[^>]*\sclass=|<script|<img|<style|שגיאת לואה/i.test(rec[1]), 'HTML לא נקי: ' + rec[0]);
   }
 }
 assert.strictEqual(n, index.articles.length, 'מספר הערכים ברסיסים');

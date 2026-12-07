@@ -13,7 +13,7 @@ SAMPLE = """
 <p><b>תרומה</b> היא <a href="/wiki/%D7%9B%D7%94%D7%9F" title="כהן">מתנת כהונה</a>
 <sup class="reference"><a href="#cite_note-1">[1]</a></sup> ראו <a class="external" href="https://x.org">אתר</a>.</p>
 <h2><span class="mw-headline">דיניה</span><span class="mw-editsection">[עריכה]</span></h2>
-<p style="color:red" onclick="x()">שיעורה <i>אחד מחמישים</i>.</p>
+<p style="color:red" onclick="x()"><strong class="error">שגיאת לואה: תוכן כפול</strong>שיעורה <i>אחד מחמישים</i>.</p>
 <figure><img src="a.png"></figure>
 <h2><span class="mw-headline">הערות שוליים</span></h2>
 <ol class="references"><li>מקור</li></ol>
@@ -31,7 +31,7 @@ class CleanHtmlTest(unittest.TestCase):
         self.assertIn("<h2>דיניה</h2>", html)
         self.assertIn("<i>אחד מחמישים</i>", html)
         for bad in ("infobox", "תיבה", "[1]", "עריכה", "הערות שוליים", "מקור", "קישורים חיצוניים",
-                    "style=", "onclick", "<img", "https://", "ערך זה עוסק"):
+                    "style=", "onclick", "שגיאת לואה", "<img", "https://", "ערך זה עוסק"):
             self.assertNotIn(bad, html)
         self.assertIn("אתר", html)  # טקסט הקישור החיצוני נשאר
 
