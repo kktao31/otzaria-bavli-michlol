@@ -143,6 +143,7 @@ function buildTerms(titles, opts) {
     if (!isContentTitle(splitTitle(from).base)) continue;
     const target = resolve(from);
     if (!target || !usable(target)) continue;
+    if (qualifierRank(splitTitle(target).qualifier) < 0) continue; // "השלח"→"השילוח (כתב עת)"
     const fromPhrase = M.normalizePhrase(splitTitle(from).base);
     if (fromPhrase && !fromPhrase.includes(' ') && !isAbbreviation(from) && !closeRedirect(fromPhrase, target)) continue;
     add(from, target, 'redirect', 0);
