@@ -4451,6 +4451,3285 @@
      "src": "ai-context"
     }
    ]
+  },
+  "יב": {
+   "status": "reviewed",
+   "reviewer": "Claude Sonnet 5.5",
+   "date": "2026-12-08",
+   "links": [
+    {
+     "text": "אהבה רבה",
+     "occ": 1,
+     "articles": [
+      "ברכת אהבה רבה",
+      "ברכות קריאת שמע"
+     ],
+     "src": "ai-context"
+    },
+    {
+     "text": "יוצר אור",
+     "occ": 1,
+     "articles": [
+      "ברכת יוצר"
+     ],
+     "src": "ai-context"
+    },
+    {
+     "text": "עשרת הדברות",
+     "occ": 1,
+     "articles": [
+      "עשרת הדיברות"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "והיה אם שמוע",
+     "occ": 1,
+     "articles": [
+      "והיה אם שמוע"
+     ],
+     "src": "ai-context"
+    },
+    {
+     "text": "ועבודה",
+     "occ": 1,
+     "articles": [
+      "ברכת עבודה"
+     ],
+     "src": "ai-context"
+    },
+    {
+     "text": "וברכת כהנים",
+     "occ": 1,
+     "articles": [
+      "ברכת כהנים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יהודה",
+     "occ": 1,
+     "articles": [
+      "רב יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שמואל",
+     "occ": 1,
+     "articles": [
+      "שמואל (אמורא)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבה בר בר חנה",
+     "occ": 1,
+     "articles": [
+      "רבה בר בר חנה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בסורא",
+     "occ": 1,
+     "articles": [
+      "סורא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב חסדא",
+     "occ": 1,
+     "articles": [
+      "רב חסדא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב אשי",
+     "occ": 1,
+     "articles": [
+      "רב אשי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ובשבת",
+     "occ": 1,
+     "articles": [
+      "שבת"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ברכה",
+     "occ": 1,
+     "articles": [
+      "ברכה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי חלבו",
+     "occ": 1,
+     "articles": [
+      "רבי חלבו"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שהכל נהיה בדברו",
+     "occ": 1,
+     "articles": [
+      "ברכת שהכל נהיה בדברו"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שחרית",
+     "occ": 1,
+     "articles": [
+      "תפילת שחרית"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ערבית",
+     "occ": 1,
+     "articles": [
+      "תפילת ערבית"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לרבי יוחנן",
+     "occ": 1,
+     "articles": [
+      "רבי יוחנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבה בר עולא",
+     "occ": 1,
+     "articles": [
+      "רבה בר עולא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לא יצא ידי חובתו",
+     "occ": 1,
+     "articles": [
+      "יציאה ידי חובה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לחייא בר רב",
+     "occ": 1,
+     "articles": [
+      "חייא בר רב"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב ששת",
+     "occ": 1,
+     "articles": [
+      "רב ששת"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "האל הקדוש",
+     "occ": 1,
+     "articles": [
+      "ברכת קדושת השם"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ראש השנה",
+     "occ": 1,
+     "articles": [
+      "ראש השנה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ויום הכפורים",
+     "occ": 1,
+     "articles": [
+      "יום הכיפורים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "המלך הקדוש",
+     "occ": 1,
+     "articles": [
+      "עשרת ימי תשובה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ורבי אלעזר",
+     "occ": 1,
+     "articles": [
+      "רבי אלעזר בן פדת"
+     ],
+     "src": "ai-fixed"
+    },
+    {
+     "text": "רב יוסף",
+     "occ": 1,
+     "articles": [
+      "רב יוסף"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבה",
+     "occ": 8,
+     "articles": [
+      "רבה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבא",
+     "occ": 1,
+     "articles": [
+      "רבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "תלמיד חכם",
+     "occ": 1,
+     "articles": [
+      "תלמיד חכם"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ופלשתים",
+     "occ": 1,
+     "articles": [
+      "פלשתים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "הכהנים",
+     "occ": 1,
+     "articles": [
+      "כהן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בגבעת שאול",
+     "occ": 1,
+     "articles": [
+      "גבעת שאול"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בת קול",
+     "occ": 1,
+     "articles": [
+      "בת קול"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "פרשת בלק",
+     "occ": 1,
+     "articles": [
+      "פרשת בלק"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בקריאת שמע",
+     "occ": 1,
+     "articles": [
+      "קריאת שמע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "טורח צבור",
+     "occ": 1,
+     "articles": [
+      "טורח ציבור"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבית",
+     "occ": 3,
+     "articles": [
+      "ריבית"
+     ],
+     "src": "ai-fixed"
+    },
+    {
+     "text": "יציאת מצרים",
+     "occ": 1,
+     "articles": [
+      "יציאת מצרים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "משה רבינו",
+     "occ": 1,
+     "articles": [
+      "משה רבינו"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ציצית",
+     "occ": 1,
+     "articles": [
+      "ציצית"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "הרהור עבירה",
+     "occ": 1,
+     "articles": [
+      "הרהורים רעים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "עבודה זרה",
+     "occ": 1,
+     "articles": [
+      "עבודה זרה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מינות",
+     "occ": 1,
+     "articles": [
+      "מינות"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אלעזר בן עזריה",
+     "occ": 1,
+     "articles": [
+      "רבי אלעזר בן עזריה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בן זומא",
+     "occ": 1,
+     "articles": [
+      "בן זומא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "העולם הזה",
+     "occ": 1,
+     "articles": [
+      "העולם הזה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לימות המשיח",
+     "occ": 1,
+     "articles": [
+      "ימות המשיח"
+     ],
+     "src": "auto+ai"
+    }
+   ]
+  },
+  "יג": {
+   "status": "reviewed",
+   "reviewer": "Claude Sonnet 5.5",
+   "date": "2026-12-08",
+   "links": [
+    {
+     "text": "יציאת מצרים",
+     "occ": 1,
+     "articles": [
+      "יציאת מצרים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יוסף",
+     "occ": 1,
+     "articles": [
+      "רב יוסף"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מלחמת גוג ומגוג",
+     "occ": 1,
+     "articles": [
+      "מלחמת גוג ומגוג"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בר קפרא",
+     "occ": 1,
+     "articles": [
+      "בר קפרא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אליעזר",
+     "occ": 1,
+     "articles": [
+      "רבי אליעזר בן הורקנוס"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "קודשא בריך הוא",
+     "occ": 1,
+     "articles": [
+      "אלקים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יוסי בר זבידא",
+     "occ": 1,
+     "articles": [
+      "רבי יוסי בר זבידא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "הדרן עלך",
+     "occ": 1,
+     "articles": [
+      "הדרן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי מאיר",
+     "occ": 1,
+     "articles": [
+      "רבי מאיר"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יהודה",
+     "occ": 1,
+     "articles": [
+      "רבי יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "והיה אם שמוע",
+     "occ": 1,
+     "articles": [
+      "והיה אם שמוע"
+     ],
+     "src": "ai-context"
+    },
+    {
+     "text": "רבי יהושע בן קרחה",
+     "occ": 1,
+     "articles": [
+      "רבי יהושע בן קרחה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "קריאת שמע",
+     "occ": 1,
+     "articles": [
+      "קריאת שמע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי עקיבא",
+     "occ": 1,
+     "articles": [
+      "רבי עקיבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבה בר בר חנה",
+     "occ": 1,
+     "articles": [
+      "רבה בר בר חנה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יוחנן",
+     "occ": 1,
+     "articles": [
+      "רבי יוחנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יאשיה",
+     "occ": 1,
+     "articles": [
+      "רבי יאשיה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שמע ישראל",
+     "occ": 1,
+     "articles": [
+      "שמע ישראל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבא",
+     "occ": 1,
+     "articles": [
+      "רבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב אחא בר יעקב",
+     "occ": 1,
+     "articles": [
+      "רב אחא בר יעקב"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב אשי",
+     "occ": 1,
+     "articles": [
+      "רב אשי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ולארבע רוחות השמים",
+     "occ": 1,
+     "articles": [
+      "רוחות השמיים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יהודה",
+     "occ": 1,
+     "articles": [
+      "רב יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יהודה הנשיא",
+     "occ": 1,
+     "articles": [
+      "רבי יהודה הנשיא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לרבי חייא",
+     "occ": 1,
+     "articles": [
+      "רבי חייא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי שמעון ברבי",
+     "occ": 1,
+     "articles": [
+      "רבי שמעון ברבי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרב שמואל בר מרתא",
+     "occ": 1,
+     "articles": [
+      "רב שמואל בר מרתא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב נחמן",
+     "occ": 1,
+     "articles": [
+      "רב נחמן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרבה",
+     "occ": 1,
+     "articles": [
+      "רבה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יהושע בן לוי",
+     "occ": 1,
+     "articles": [
+      "רבי יהושע בן לוי"
+     ],
+     "src": "auto+ai"
+    }
+   ]
+  },
+  "יד": {
+   "status": "reviewed",
+   "reviewer": "Claude Sonnet 5.5",
+   "date": "2026-12-08",
+   "links": [
+    {
+     "text": "רבי מאיר",
+     "occ": 1,
+     "articles": [
+      "רבי מאיר"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יהודה",
+     "occ": 1,
+     "articles": [
+      "רבי יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי חייא",
+     "occ": 1,
+     "articles": [
+      "רבי חייא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "קל וחומר",
+     "occ": 1,
+     "articles": [
+      "קל וחומר"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "קריאת שמע",
+     "occ": 1,
+     "articles": [
+      "קריאת שמע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דאורייתא",
+     "occ": 1,
+     "articles": [
+      "דאורייתא ודרבנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "פרסומי ניסא",
+     "occ": 1,
+     "articles": [
+      "פרסום הנס"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבה",
+     "occ": 1,
+     "articles": [
+      "רבה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב בר שבא",
+     "occ": 1,
+     "articles": [
+      "רב בר שבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרבינא",
+     "occ": 1,
+     "articles": [
+      "רבינא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אמי",
+     "occ": 1,
+     "articles": [
+      "רבי אמי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בתענית",
+     "occ": 1,
+     "articles": [
+      "תענית"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ברכה",
+     "occ": 1,
+     "articles": [
+      "ברכה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ורבי אסי",
+     "occ": 1,
+     "articles": [
+      "רבי אסי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רביעתא",
+     "occ": 1,
+     "articles": [
+      "רביעית"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ושמואל",
+     "occ": 1,
+     "articles": [
+      "שמואל (אמורא)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב ששת",
+     "occ": 1,
+     "articles": [
+      "רב ששת"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יונה",
+     "occ": 1,
+     "articles": [
+      "רבי יונה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי זירא",
+     "occ": 1,
+     "articles": [
+      "רבי זירא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "אידי בר אבין",
+     "occ": 1,
+     "articles": [
+      "רב אידי בר אבין"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יצחק בר אשיאן",
+     "occ": 1,
+     "articles": [
+      "רב יצחק בר אשיאן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "הקדוש ברוך הוא",
+     "occ": 1,
+     "articles": [
+      "אלקים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "חלום",
+     "occ": 1,
+     "articles": [
+      "חלום"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרבי חייא בר אבא",
+     "occ": 1,
+     "articles": [
+      "רבי חייא בר אבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יוחנן",
+     "occ": 1,
+     "articles": [
+      "רבי יוחנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אבהו",
+     "occ": 1,
+     "articles": [
+      "רבי אבהו"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יוסף",
+     "occ": 1,
+     "articles": [
+      "רב יוסף"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב שמואל בר יהודה",
+     "occ": 1,
+     "articles": [
+      "רב שמואל בר יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ערבית",
+     "occ": 1,
+     "articles": [
+      "תפילת ערבית"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "אביי",
+     "occ": 1,
+     "articles": [
+      "אביי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב פפא",
+     "occ": 1,
+     "articles": [
+      "רב פפא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ציצית",
+     "occ": 1,
+     "articles": [
+      "ציצית"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "חייא בר רב",
+     "occ": 1,
+     "articles": [
+      "חייא בר רב"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "יציאת מצרים",
+     "occ": 1,
+     "articles": [
+      "יציאת מצרים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יהושע בן קרחה",
+     "occ": 1,
+     "articles": [
+      "רבי יהושע בן קרחה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי שמעון בן יוחי",
+     "occ": 1,
+     "articles": [
+      "רבי שמעון בר יוחאי"
+     ],
+     "src": "ai-context"
+    },
+    {
+     "text": "והיה אם שמוע",
+     "occ": 1,
+     "articles": [
+      "והיה אם שמוע"
+     ],
+     "src": "ai-context"
+    },
+    {
+     "text": "תפילין",
+     "occ": 1,
+     "articles": [
+      "תפילין"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב חייא בר אשי",
+     "occ": 1,
+     "articles": [
+      "רב חייא בר אשי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "עדות שקר",
+     "occ": 1,
+     "articles": [
+      "עדות שקר"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "נסכים",
+     "occ": 1,
+     "articles": [
+      "נסכים (קרבן)"
+     ],
+     "src": "auto+ai"
+    }
+   ]
+  },
+  "טו": {
+   "status": "reviewed",
+   "reviewer": "Claude Sonnet 5.5",
+   "date": "2026-12-08",
+   "links": [
+    {
+     "text": "תפילין",
+     "occ": 1,
+     "articles": [
+      "תפילין"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "קריאת שמע",
+     "occ": 1,
+     "articles": [
+      "קריאת שמע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי חייא בר אבא",
+     "occ": 1,
+     "articles": [
+      "רבי חייא בר אבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יוחנן",
+     "occ": 1,
+     "articles": [
+      "רבי יוחנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "קרבן",
+     "occ": 1,
+     "articles": [
+      "קרבן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבא",
+     "occ": 1,
+     "articles": [
+      "רבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבינא",
+     "occ": 1,
+     "articles": [
+      "רבינא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "צורבא מרבנן",
+     "occ": 1,
+     "articles": [
+      "צורבא מרבנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב חסדא",
+     "occ": 1,
+     "articles": [
+      "רב חסדא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מיל",
+     "occ": 3,
+     "articles": [
+      "מיל (הלכה)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יוסי",
+     "occ": 1,
+     "articles": [
+      "רבי יוסי"
+     ],
+     "src": "ai-context"
+    },
+    {
+     "text": "רבי יהודה",
+     "occ": 1,
+     "articles": [
+      "רבי יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ותנא קמא",
+     "occ": 1,
+     "articles": [
+      "תנא קמא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "תרומתו",
+     "occ": 1,
+     "articles": [
+      "תרומה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דאורייתא",
+     "occ": 1,
+     "articles": [
+      "דאורייתא ודרבנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ברכה",
+     "occ": 1,
+     "articles": [
+      "ברכה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "אוקימתא",
+     "occ": 1,
+     "articles": [
+      "אוקימתא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ברכת המזון",
+     "occ": 1,
+     "articles": [
+      "ברכת המזון"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אלעזר בן עזריה",
+     "occ": 1,
+     "articles": [
+      "רבי אלעזר בן עזריה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שמע ישראל",
+     "occ": 1,
+     "articles": [
+      "שמע ישראל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי מאיר",
+     "occ": 1,
+     "articles": [
+      "רבי מאיר"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב מתנה",
+     "occ": 1,
+     "articles": [
+      "רב מתנה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מחרש שוטה וקטן",
+     "occ": 1,
+     "articles": [
+      "חרש, שוטה וקטן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לכתחילה",
+     "occ": 1,
+     "articles": [
+      "לכתחילה ובדיעבד"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב שילא",
+     "occ": 1,
+     "articles": [
+      "רב שילא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יוסף",
+     "occ": 1,
+     "articles": [
+      "רב יוסף"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יאשיה",
+     "occ": 1,
+     "articles": [
+      "רבי יאשיה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "קל וחומר",
+     "occ": 1,
+     "articles": [
+      "קל וחומר"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "תחיית המתים",
+     "occ": 1,
+     "articles": [
+      "תחיית המתים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אושעיא",
+     "occ": 1,
+     "articles": [
+      "רבי אושעיא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "סוטה",
+     "occ": 1,
+     "articles": [
+      "סוטה (הלכה)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי חמא ברבי חנינא",
+     "occ": 1,
+     "articles": [
+      "רב חמא בר חנינא (הראשון)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "גיהנם",
+     "occ": 1,
+     "articles": [
+      "גיהנום"
+     ],
+     "src": "auto+ai"
+    }
+   ]
+  },
+  "טז": {
+   "status": "reviewed",
+   "reviewer": "Claude Sonnet 5.5",
+   "date": "2026-12-08",
+   "links": [
+    {
+     "text": "מטומאה",
+     "occ": 1,
+     "articles": [
+      "טומאה וטהרה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אמי",
+     "occ": 1,
+     "articles": [
+      "רבי אמי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ורבי אסי",
+     "occ": 1,
+     "articles": [
+      "רבי אסי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לרבי אלעזר",
+     "occ": 1,
+     "articles": [
+      "רבי אלעזר בן פדת"
+     ],
+     "src": "ai-fixed"
+    },
+    {
+     "text": "דרבי יוחנן",
+     "occ": 1,
+     "articles": [
+      "רבי יוחנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מקריאת שמע",
+     "occ": 1,
+     "articles": [
+      "קריאת שמע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מוצאי שבת",
+     "occ": 1,
+     "articles": [
+      "מוצאי שבת"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ברבן גמליאל",
+     "occ": 1,
+     "articles": [
+      "רבן גמליאל דיבנה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "התאנה",
+     "occ": 1,
+     "articles": [
+      "תאנה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שמואל",
+     "occ": 1,
+     "articles": [
+      "שמואל (אמורא)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לרבא",
+     "occ": 1,
+     "articles": [
+      "רבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שמע ישראל",
+     "occ": 1,
+     "articles": [
+      "שמע ישראל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב ששת",
+     "occ": 1,
+     "articles": [
+      "רב ששת"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בית הלל",
+     "occ": 1,
+     "articles": [
+      "בית הלל ובית שמאי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "הפועלים",
+     "occ": 1,
+     "articles": [
+      "פועל (הלכה)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שמונה עשרה",
+     "occ": 1,
+     "articles": [
+      "תפילת שמונה עשרה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מעין שמונה עשרה",
+     "occ": 1,
+     "articles": [
+      "תפילת מעין שמונה עשרה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יהושע",
+     "occ": 1,
+     "articles": [
+      "רבי יהושע בן חנניה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בסעודתן",
+     "occ": 1,
+     "articles": [
+      "סעודה (הלכה)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בברכת הארץ",
+     "occ": 1,
+     "articles": [
+      "ברכת המזון"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בונה ירושלים",
+     "occ": 1,
+     "articles": [
+      "ברכת ירושלים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "הבתולה",
+     "occ": 1,
+     "articles": [
+      "בתולה (הלכה)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב פפא",
+     "occ": 1,
+     "articles": [
+      "רב פפא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אבא בר זבדא",
+     "occ": 1,
+     "articles": [
+      "רבי אבא בר זבדא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "התפילין",
+     "occ": 1,
+     "articles": [
+      "תפילין"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבן שמעון בן גמליאל",
+     "occ": 1,
+     "articles": [
+      "רבן שמעון בן גמליאל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "אנינות",
+     "occ": 1,
+     "articles": [
+      "אנינות"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרבנן",
+     "occ": 1,
+     "articles": [
+      "דאורייתא ודרבנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אליעזר",
+     "occ": 1,
+     "articles": [
+      "רבי אליעזר בן הורקנוס"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מספידין",
+     "occ": 1,
+     "articles": [
+      "הספד"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יוסי",
+     "occ": 1,
+     "articles": [
+      "רבי יוסי"
+     ],
+     "src": "ai-context"
+    },
+    {
+     "text": "העולם הזה",
+     "occ": 1,
+     "articles": [
+      "העולם הזה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "והעולם הבא",
+     "occ": 1,
+     "articles": [
+      "העולם הבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "יהי רצון",
+     "occ": 1,
+     "articles": [
+      "יהי רצון (יהדות)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בגן עדן",
+     "occ": 1,
+     "articles": [
+      "גן עדן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ויצר טוב",
+     "occ": 1,
+     "articles": [
+      "יצר הטוב"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי זירא",
+     "occ": 1,
+     "articles": [
+      "רבי זירא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי חייא",
+     "occ": 1,
+     "articles": [
+      "רבי חייא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ברכה",
+     "occ": 2,
+     "articles": [
+      "ברכה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "אהבת תורה",
+     "occ": 1,
+     "articles": [
+      "אהבת תורה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ויראת שמים",
+     "occ": 1,
+     "articles": [
+      "יראת השם"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ומשטן",
+     "occ": 1,
+     "articles": [
+      "שטן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ומבעל דין",
+     "occ": 1,
+     "articles": [
+      "בעלי דין"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב ספרא",
+     "occ": 1,
+     "articles": [
+      "רב ספרא"
+     ],
+     "src": "auto+ai"
+    }
+   ]
+  },
+  "יז": {
+   "status": "reviewed",
+   "reviewer": "Claude Sonnet 5.5",
+   "date": "2026-12-08",
+   "links": [
+    {
+     "text": "יהי רצון",
+     "occ": 1,
+     "articles": [
+      "יהי רצון (יהדות)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אלכסנדרי",
+     "occ": 1,
+     "articles": [
+      "רבי אלכסנדרי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבא",
+     "occ": 1,
+     "articles": [
+      "רבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "קל וחומר",
+     "occ": 1,
+     "articles": [
+      "קל וחומר"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "יסורין",
+     "occ": 1,
+     "articles": [
+      "ייסורים"
+     ],
+     "src": "ai-context"
+    },
+    {
+     "text": "וידוי",
+     "occ": 1,
+     "articles": [
+      "וידוי (יהדות)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרב המנונא זוטי",
+     "occ": 1,
+     "articles": [
+      "רב המנונא זוטי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מיצר הרע",
+     "occ": 1,
+     "articles": [
+      "יצר הרע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב ששת",
+     "occ": 1,
+     "articles": [
+      "רב ששת"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בתעניתא",
+     "occ": 1,
+     "articles": [
+      "תענית"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שבית המקדש",
+     "occ": 1,
+     "articles": [
+      "בית המקדש"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "קרבן",
+     "occ": 1,
+     "articles": [
+      "קרבן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יוחנן",
+     "occ": 1,
+     "articles": [
+      "רבי יוחנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרבי מאיר",
+     "occ": 1,
+     "articles": [
+      "רבי מאיר"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרבנן",
+     "occ": 1,
+     "articles": [
+      "דאורייתא ודרבנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מרבה",
+     "occ": 1,
+     "articles": [
+      "רבה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דאביי",
+     "occ": 1,
+     "articles": [
+      "אביי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבן יוחנן בן זכאי",
+     "occ": 1,
+     "articles": [
+      "רבן יוחנן בן זכאי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "כעולם הזה",
+     "occ": 1,
+     "articles": [
+      "העולם הזה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "העולם הבא",
+     "occ": 1,
+     "articles": [
+      "העולם הבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "פריה ורביה",
+     "occ": 1,
+     "articles": [
+      "פרייה ורבייה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "השכינה",
+     "occ": 1,
+     "articles": [
+      "שכינה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "הקדוש ברוך הוא",
+     "occ": 1,
+     "articles": [
+      "אלקים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לרבי חייא",
+     "occ": 1,
+     "articles": [
+      "רבי חייא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אמי",
+     "occ": 1,
+     "articles": [
+      "רבי אמי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "הרקיע",
+     "occ": 1,
+     "articles": [
+      "רקיע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב חסדא",
+     "occ": 1,
+     "articles": [
+      "רב חסדא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי שמואל בר נחמני",
+     "occ": 1,
+     "articles": [
+      "רבי שמואל בר נחמני"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ושמואל",
+     "occ": 1,
+     "articles": [
+      "שמואל (אמורא)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ורבי אלעזר",
+     "occ": 1,
+     "articles": [
+      "רבי אלעזר בן פדת"
+     ],
+     "src": "ai-fixed"
+    },
+    {
+     "text": "אחיתופל",
+     "occ": 1,
+     "articles": [
+      "אחיתופל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דואג האדומי",
+     "occ": 1,
+     "articles": [
+      "דואג האדומי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "גחזי",
+     "occ": 1,
+     "articles": [
+      "גיחזי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ישו הנוצרי",
+     "occ": 1,
+     "articles": [
+      "אותו האיש"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יהודה",
+     "occ": 2,
+     "articles": [
+      "רב יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בת קול",
+     "occ": 1,
+     "articles": [
+      "בת קול"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מהר חורב",
+     "occ": 1,
+     "articles": [
+      "הר סיני"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "חרובין",
+     "occ": 1,
+     "articles": [
+      "חרובה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יוסף",
+     "occ": 1,
+     "articles": [
+      "רב יוסף"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב אשי",
+     "occ": 1,
+     "articles": [
+      "רב אשי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרבן שמעון בן גמליאל",
+     "occ": 1,
+     "articles": [
+      "רבן שמעון בן גמליאל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בתשעה באב",
+     "occ": 1,
+     "articles": [
+      "תשעה באב"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "תלמידי חכמים",
+     "occ": 1,
+     "articles": [
+      "תלמיד חכם"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "קריאת שמע",
+     "occ": 1,
+     "articles": [
+      "קריאת שמע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ואנן סהדי",
+     "occ": 1,
+     "articles": [
+      "אנן סהדי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "הדרן עלך",
+     "occ": 1,
+     "articles": [
+      "הדרן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "התפילין",
+     "occ": 1,
+     "articles": [
+      "תפילין"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ובמזוזה",
+     "occ": 1,
+     "articles": [
+      "מזוזה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ובברכת המזון",
+     "occ": 1,
+     "articles": [
+      "ברכת המזון"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מחיצה",
+     "occ": 1,
+     "articles": [
+      "מחיצה (הלכה)"
+     ],
+     "src": "auto+ai"
+    }
+   ]
+  },
+  "יח": {
+   "status": "reviewed",
+   "reviewer": "Claude Sonnet 5.5",
+   "date": "2026-12-08",
+   "links": [
+    {
+     "text": "מקריאת שמע",
+     "occ": 1,
+     "articles": [
+      "קריאת שמע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "התפילין",
+     "occ": 1,
+     "articles": [
+      "תפילין"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ובשבת",
+     "occ": 1,
+     "articles": [
+      "שבת"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבן שמעון בן גמליאל",
+     "occ": 1,
+     "articles": [
+      "רבן שמעון בן גמליאל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יוחנן",
+     "occ": 1,
+     "articles": [
+      "רבי יוחנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב פפא",
+     "occ": 1,
+     "articles": [
+      "רב פפא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב אשי",
+     "occ": 1,
+     "articles": [
+      "רב אשי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בבית הקברות",
+     "occ": 1,
+     "articles": [
+      "בית קברות"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "וספר תורה",
+     "occ": 1,
+     "articles": [
+      "ספר תורה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לועג לרש",
+     "occ": 1,
+     "articles": [
+      "לועג לרש"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ארבע אמות",
+     "occ": 1,
+     "articles": [
+      "אמה (יחידת מידה)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בן עזאי",
+     "occ": 1,
+     "articles": [
+      "בן עזאי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבינא",
+     "occ": 1,
+     "articles": [
+      "רבינא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יהודה",
+     "occ": 1,
+     "articles": [
+      "רב יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב אסי",
+     "occ": 1,
+     "articles": [
+      "רב אסי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי חייא",
+     "occ": 1,
+     "articles": [
+      "רבי חייא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ובניהו בן יהוידע",
+     "occ": 1,
+     "articles": [
+      "בניהו בן יהוידע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "פועלים",
+     "occ": 1,
+     "articles": [
+      "פועל (הלכה)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רשעים",
+     "occ": 1,
+     "articles": [
+      "רשע (הלכה)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בני רבי חייא",
+     "occ": 1,
+     "articles": [
+      "בני רבי חייא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בערב ראש השנה",
+     "occ": 1,
+     "articles": [
+      "ערב ראש השנה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בצורת",
+     "occ": 1,
+     "articles": [
+      "בצורת"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "קבורה",
+     "occ": 1,
+     "articles": [
+      "קבורה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "זוזי",
+     "occ": 1,
+     "articles": [
+      "זוז"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דאבוה דשמואל",
+     "occ": 1,
+     "articles": [
+      "אבוה דשמואל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שמואל",
+     "occ": 2,
+     "articles": [
+      "שמואל (אמורא)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "למתיבתא דרקיעא",
+     "occ": 1,
+     "articles": [
+      "מתיבתא דרקיעא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרבי אפס",
+     "occ": 1,
+     "articles": [
+      "רבי אפס"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יונתן",
+     "occ": 3,
+     "articles": [
+      "רבי יונתן בן אלעזר"
+     ],
+     "src": "ai-fixed"
+    },
+    {
+     "text": "רבי שמואל בר נחמני",
+     "occ": 1,
+     "articles": [
+      "רבי שמואל בר נחמני"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "הקדוש ברוך הוא",
+     "occ": 1,
+     "articles": [
+      "אלקים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שבועה",
+     "occ": 1,
+     "articles": [
+      "שבועה"
+     ],
+     "src": "auto+ai"
+    }
+   ]
+  },
+  "יט": {
+   "status": "reviewed",
+   "reviewer": "Claude Sonnet 5.5",
+   "date": "2026-12-08",
+   "links": [
+    {
+     "text": "רב פפא",
+     "occ": 1,
+     "articles": [
+      "רב פפא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שמואל",
+     "occ": 1,
+     "articles": [
+      "שמואל (אמורא)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "צורבא מרבנן",
+     "occ": 1,
+     "articles": [
+      "צורבא מרבנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דקודשא בריך הוא",
+     "occ": 1,
+     "articles": [
+      "אלקים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יהושע בן לוי",
+     "occ": 1,
+     "articles": [
+      "רבי יהושע בן לוי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "תלמידי חכמים",
+     "occ": 1,
+     "articles": [
+      "תלמיד חכם"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בגיהנם",
+     "occ": 1,
+     "articles": [
+      "גיהנום"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי ישמעאל",
+     "occ": 1,
+     "articles": [
+      "רבי ישמעאל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בית דין",
+     "occ": 1,
+     "articles": [
+      "בית דין"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "במשנתנו",
+     "occ": 1,
+     "articles": [
+      "משנה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אלעזר",
+     "occ": 1,
+     "articles": [
+      "רבי אלעזר בן פדת"
+     ],
+     "src": "ai-fixed"
+    },
+    {
+     "text": "בנטילת ידים",
+     "occ": 1,
+     "articles": [
+      "נטילת ידיים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "הגיורת",
+     "occ": 1,
+     "articles": [
+      "גיור"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יהודה",
+     "occ": 1,
+     "articles": [
+      "רבי יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שעקביא בן מהללאל",
+     "occ": 1,
+     "articles": [
+      "עקביא בן מהללאל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "עזרה",
+     "occ": 1,
+     "articles": [
+      "העזרה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שמעון בן שטח",
+     "occ": 1,
+     "articles": [
+      "שמעון בן שטח"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לחוני המעגל",
+     "occ": 1,
+     "articles": [
+      "חוני המעגל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יוסף",
+     "occ": 1,
+     "articles": [
+      "רב יוסף"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "תודוס איש רומי",
+     "occ": 1,
+     "articles": [
+      "תודוס איש רומי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ברייתא",
+     "occ": 1,
+     "articles": [
+      "ברייתא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אליעזר",
+     "occ": 1,
+     "articles": [
+      "רבי אליעזר בן הורקנוס"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "תנורו של עכנאי",
+     "occ": 1,
+     "articles": [
+      "תנורו של עכנאי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יהודה",
+     "occ": 1,
+     "articles": [
+      "רב יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "וטמאוהו",
+     "occ": 1,
+     "articles": [
+      "טומאה וטהרה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לקריאת שמע",
+     "occ": 1,
+     "articles": [
+      "קריאת שמע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בהספד",
+     "occ": 1,
+     "articles": [
+      "הספד"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "יהי רצון",
+     "occ": 1,
+     "articles": [
+      "יהי רצון (יהדות)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "אביי",
+     "occ": 1,
+     "articles": [
+      "אביי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי שמעון בן לקיש",
+     "occ": 1,
+     "articles": [
+      "ריש לקיש"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לשטן",
+     "occ": 1,
+     "articles": [
+      "שטן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "כלאים",
+     "occ": 1,
+     "articles": [
+      "כלאיים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "חלול השם",
+     "occ": 1,
+     "articles": [
+      "חילול השם"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בבית הפרס",
+     "occ": 1,
+     "articles": [
+      "בית הפרס"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרבנן",
+     "occ": 1,
+     "articles": [
+      "דאורייתא ודרבנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מלכי ישראל",
+     "occ": 1,
+     "articles": [
+      "מלכי יהודה וישראל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "אומות העולם",
+     "occ": 1,
+     "articles": [
+      "גוי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבא",
+     "occ": 3,
+     "articles": [
+      "רבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "טפח",
+     "occ": 1,
+     "articles": [
+      "טפח"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "גדול כבוד הבריות",
+     "occ": 1,
+     "articles": [
+      "כבוד הבריות"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לא תעשה",
+     "occ": 1,
+     "articles": [
+      "מצוות לא תעשה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב בר שבא",
+     "occ": 1,
+     "articles": [
+      "רב בר שבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבה",
+     "occ": 2,
+     "articles": [
+      "רבה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בבית הקברות",
+     "occ": 1,
+     "articles": [
+      "בית קברות"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "זקן ואינה לפי כבודו",
+     "occ": 1,
+     "articles": [
+      "זקן ואינה לפי כבודו"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "למת מצוה",
+     "occ": 1,
+     "articles": [
+      "מת מצווה"
+     ],
+     "src": "auto+ai"
+    }
+   ]
+  },
+  "כ": {
+   "status": "reviewed",
+   "reviewer": "Claude Sonnet 5.5",
+   "date": "2026-12-08",
+   "links": [
+    {
+     "text": "למת מצוה",
+     "occ": 1,
+     "articles": [
+      "מת מצווה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "שב ואל תעשה",
+     "occ": 1,
+     "articles": [
+      "שב ואל תעשה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב פפא",
+     "occ": 1,
+     "articles": [
+      "רב פפא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לאביי",
+     "occ": 1,
+     "articles": [
+      "אביי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרב יהודה",
+     "occ": 1,
+     "articles": [
+      "רב יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ושמואל",
+     "occ": 1,
+     "articles": [
+      "שמואל (אמורא)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרב אדא בר אהבה",
+     "occ": 1,
+     "articles": [
+      "רב אדא בר אהבה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "זוזי",
+     "occ": 1,
+     "articles": [
+      "זוז"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב גידל",
+     "occ": 1,
+     "articles": [
+      "רב גידל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דטבילה",
+     "occ": 1,
+     "articles": [
+      "טבילה (יהדות)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מיצר הרע",
+     "occ": 1,
+     "articles": [
+      "יצר הרע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יוחנן",
+     "occ": 1,
+     "articles": [
+      "רבי יוחנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אבהו",
+     "occ": 1,
+     "articles": [
+      "רבי אבהו"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "עין הרע",
+     "occ": 1,
+     "articles": [
+      "עין הרע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מקריאת שמע",
+     "occ": 1,
+     "articles": [
+      "קריאת שמע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "התפילין",
+     "occ": 1,
+     "articles": [
+      "תפילין"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ובמזוזה",
+     "occ": 1,
+     "articles": [
+      "מזוזה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ובברכת המזון",
+     "occ": 1,
+     "articles": [
+      "ברכת המזון"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מצות עשה",
+     "occ": 1,
+     "articles": [
+      "מצוות עשה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לתלמוד תורה",
+     "occ": 1,
+     "articles": [
+      "תלמוד תורה (מצווה)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מדרבנן",
+     "occ": 1,
+     "articles": [
+      "דאורייתא ודרבנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבא",
+     "occ": 1,
+     "articles": [
+      "רבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבינא",
+     "occ": 1,
+     "articles": [
+      "רבינא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "נפקא מינה",
+     "occ": 1,
+     "articles": [
+      "נפקא מינה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב עוירא",
+     "occ": 1,
+     "articles": [
+      "רב עוירא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרבי אמי",
+     "occ": 1,
+     "articles": [
+      "רבי אמי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרבי אסי",
+     "occ": 1,
+     "articles": [
+      "רבי אסי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מלאכי השרת",
+     "occ": 1,
+     "articles": [
+      "מלאך"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "הקדוש ברוך הוא",
+     "occ": 1,
+     "articles": [
+      "אלקים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "כזית",
+     "occ": 1,
+     "articles": [
+      "כזית"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "כביצה",
+     "occ": 1,
+     "articles": [
+      "כביצה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בעל קרי",
+     "occ": 1,
+     "articles": [
+      "בעל קרי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יהודה",
+     "occ": 1,
+     "articles": [
+      "רבי יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ורב חסדא",
+     "occ": 1,
+     "articles": [
+      "רב חסדא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אלעזר",
+     "occ": 1,
+     "articles": [
+      "רבי אלעזר בן פדת"
+     ],
+     "src": "ai-fixed"
+    }
+   ]
+  },
+  "כא": {
+   "status": "reviewed",
+   "reviewer": "Claude Sonnet 5.5",
+   "date": "2026-12-08",
+   "links": [
+    {
+     "text": "בעל קרי",
+     "occ": 1,
+     "articles": [
+      "בעל קרי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ברכת המזון",
+     "occ": 1,
+     "articles": [
+      "ברכת המזון"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "קריאת שמע",
+     "occ": 1,
+     "articles": [
+      "קריאת שמע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דאורייתא",
+     "occ": 1,
+     "articles": [
+      "דאורייתא ודרבנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יהודה",
+     "occ": 1,
+     "articles": [
+      "רב יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לברכת התורה",
+     "occ": 1,
+     "articles": [
+      "ברכות התורה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יוחנן",
+     "occ": 1,
+     "articles": [
+      "רבי יוחנן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מקל וחומר",
+     "occ": 1,
+     "articles": [
+      "קל וחומר"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ספק",
+     "occ": 1,
+     "articles": [
+      "ספק (הלכה)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "אמת ויציב",
+     "occ": 1,
+     "articles": [
+      "ברכות קריאת שמע"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב יוסף",
+     "occ": 1,
+     "articles": [
+      "רב יוסף"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "אביי",
+     "occ": 1,
+     "articles": [
+      "אביי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "יציאת מצרים",
+     "occ": 1,
+     "articles": [
+      "יציאת מצרים"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ורבי אלעזר",
+     "occ": 1,
+     "articles": [
+      "רבי אלעזר בן פדת"
+     ],
+     "src": "ai-fixed"
+    },
+    {
+     "text": "שמואל",
+     "occ": 1,
+     "articles": [
+      "שמואל (אמורא)"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ברכה",
+     "occ": 1,
+     "articles": [
+      "ברכה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב נחמן",
+     "occ": 1,
+     "articles": [
+      "רב נחמן"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבה בר אבוה",
+     "occ": 1,
+     "articles": [
+      "רבה בר אבוה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בשבת",
+     "occ": 1,
+     "articles": [
+      "שבת"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "כבוד שבת",
+     "occ": 1,
+     "articles": [
+      "כבוד שבת"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "לבית הכנסת",
+     "occ": 1,
+     "articles": [
+      "בית כנסת"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב הונא",
+     "occ": 1,
+     "articles": [
+      "רב הונא"
+     ],
+     "src": "ai-context"
+    },
+    {
+     "text": "שליח צבור",
+     "occ": 1,
+     "articles": [
+      "שליח ציבור"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יהושע בן לוי",
+     "occ": 1,
+     "articles": [
+      "רבי יהושע בן לוי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב אדא בר אהבה",
+     "occ": 1,
+     "articles": [
+      "רב אדא בר אהבה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ונקדשתי בתוך בני ישראל",
+     "occ": 1,
+     "articles": [
+      "קידוש השם"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "דרבי חייא בר אבא",
+     "occ": 1,
+     "articles": [
+      "רבי חייא בר אבא"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב דימי",
+     "occ": 1,
+     "articles": [
+      "רב דימי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי יהודה",
+     "occ": 1,
+     "articles": [
+      "רבי יהודה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ורבי שמעון",
+     "occ": 1,
+     "articles": [
+      "רבי שמעון בר יוחאי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "במעשה מרכבה",
+     "occ": 1,
+     "articles": [
+      "מעשה מרכבה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "סמוכין",
+     "occ": 1,
+     "articles": [
+      "סמיכות פרשיות"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "בן עזאי",
+     "occ": 1,
+     "articles": [
+      "בן עזאי"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מכשפה",
+     "occ": 1,
+     "articles": [
+      "מכשפה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "וידעוני",
+     "occ": 1,
+     "articles": [
+      "ידעוני"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רבי אליעזר",
+     "occ": 1,
+     "articles": [
+      "רבי אליעזר בן הורקנוס"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "רב גידל",
+     "occ": 1,
+     "articles": [
+      "רב גידל"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "מהר חורב",
+     "occ": 1,
+     "articles": [
+      "הר סיני"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "ונדה",
+     "occ": 1,
+     "articles": [
+      "נידה"
+     ],
+     "src": "auto+ai"
+    },
+    {
+     "text": "טבילה",
+     "occ": 1,
+     "articles": [
+      "טבילה (יהדות)"
+     ],
+     "src": "auto+ai"
+    }
+   ]
   }
  }
 }
